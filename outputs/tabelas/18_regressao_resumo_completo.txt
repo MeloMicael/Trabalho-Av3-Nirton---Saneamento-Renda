@@ -1,0 +1,96 @@
+===== % esgoto adequado =====
+                             OLS Regression Results                            
+===============================================================================
+Dep. Variable:     pct_esgoto_adequado   R-squared:                       0.472
+Model:                             OLS   Adj. R-squared:                  0.472
+Method:                  Least Squares   F-statistic:                     1164.
+Date:                 Mon, 30 Nov 2026   Prob (F-statistic):               0.00
+Time:                         22:42:46   Log-Likelihood:                -25296.
+No. Observations:                 5570   AIC:                         5.061e+04
+Df Residuals:                     5563   BIC:                         5.065e+04
+Df Model:                            6                                         
+Covariance Type:                   HC3                                         
+===================================================================================================================
+                                                      coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------------------
+Intercept                                        -211.2338      9.612    -21.975      0.000    -230.074    -192.394
+C(regiao, Treatment('Sudeste'))[T.Norte]          -36.8325      1.298    -28.371      0.000     -39.377     -34.288
+C(regiao, Treatment('Sudeste'))[T.Nordeste]       -19.0784      1.131    -16.862      0.000     -21.296     -16.861
+C(regiao, Treatment('Sudeste'))[T.Centro-Oeste]   -34.8312      1.261    -27.613      0.000     -37.304     -32.359
+C(regiao, Treatment('Sudeste'))[T.Sul]            -22.4989      0.940    -23.936      0.000     -24.341     -20.657
+log_renda                                          33.4840      1.431     23.397      0.000      30.679      36.289
+log_domicilios                                      5.7311      0.266     21.579      0.000       5.211       6.252
+==============================================================================
+Omnibus:                       37.123   Durbin-Watson:                   1.827
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               30.226
+Skew:                          -0.108   Prob(JB):                     2.73e-07
+Kurtosis:                       2.711   Cond. No.                         348.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+===== % lixo coletado =====
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      pct_lixo_coletado   R-squared:                       0.459
+Model:                            OLS   Adj. R-squared:                  0.459
+Method:                 Least Squares   F-statistic:                     731.2
+Date:                Mon, 30 Nov 2026   Prob (F-statistic):               0.00
+Time:                        22:42:46   Log-Likelihood:                -22109.
+No. Observations:                5570   AIC:                         4.423e+04
+Df Residuals:                    5563   BIC:                         4.428e+04
+Df Model:                           6                                         
+Covariance Type:                  HC3                                         
+===================================================================================================================
+                                                      coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------------------
+Intercept                                        -133.5142      6.017    -22.190      0.000    -145.307    -121.721
+C(regiao, Treatment('Sudeste'))[T.Norte]          -10.0062      0.837    -11.955      0.000     -11.647      -8.366
+C(regiao, Treatment('Sudeste'))[T.Nordeste]        -2.2217      0.653     -3.402      0.001      -3.502      -0.942
+C(regiao, Treatment('Sudeste'))[T.Centro-Oeste]    -9.0909      0.577    -15.763      0.000     -10.221      -7.961
+C(regiao, Treatment('Sudeste'))[T.Sul]             -8.8228      0.473    -18.651      0.000      -9.750      -7.896
+log_renda                                          28.4137      0.888     32.000      0.000      26.673      30.154
+log_domicilios                                      2.2032      0.146     15.069      0.000       1.917       2.490
+==============================================================================
+Omnibus:                      465.531   Durbin-Watson:                   1.699
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              626.536
+Skew:                          -0.706   Prob(JB):                    8.90e-137
+Kurtosis:                       3.839   Cond. No.                         348.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+===== % água da rede geral =====
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:          pct_agua_rede   R-squared:                       0.235
+Model:                            OLS   Adj. R-squared:                  0.235
+Method:                 Least Squares   F-statistic:                     299.7
+Date:                Mon, 30 Nov 2026   Prob (F-statistic):               0.00
+Time:                        22:42:46   Log-Likelihood:                -23728.
+No. Observations:                5570   AIC:                         4.747e+04
+Df Residuals:                    5563   BIC:                         4.752e+04
+Df Model:                           6                                         
+Covariance Type:                  HC3                                         
+===================================================================================================================
+                                                      coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------------------
+Intercept                                         -85.0612      7.115    -11.955      0.000     -99.006     -71.116
+C(regiao, Treatment('Sudeste'))[T.Norte]          -16.5903      1.278    -12.982      0.000     -19.095     -14.085
+C(regiao, Treatment('Sudeste'))[T.Nordeste]        -0.4701      0.823     -0.571      0.568      -2.083       1.143
+C(regiao, Treatment('Sudeste'))[T.Centro-Oeste]    -6.4533      0.742     -8.699      0.000      -7.907      -4.999
+C(regiao, Treatment('Sudeste'))[T.Sul]             -9.0199      0.653    -13.818      0.000     -10.299      -7.740
+log_renda                                          19.8446      1.073     18.500      0.000      17.742      21.947
+log_domicilios                                      2.5561      0.196     13.027      0.000       2.172       2.941
+==============================================================================
+Omnibus:                      641.622   Durbin-Watson:                   1.701
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              920.304
+Skew:                          -0.878   Prob(JB):                    1.44e-200
+Kurtosis:                       3.938   Cond. No.                         348.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+

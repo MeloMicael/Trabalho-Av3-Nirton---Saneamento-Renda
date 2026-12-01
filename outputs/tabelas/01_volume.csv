@@ -1,0 +1,9 @@
+arquivo,registros_brutos,variaveis_brutas,tamanho_MB
+sidra_9848_esgoto_lixo_municipio.parquet,445600,23.0,0.82
+sidra_9848_agua_municipio.parquet,55700,23.0,0.27
+sidra_10295_renda_municipio.parquet,16710,17.0,0.24
+renda_uf_ibge.csv,28,16.0,0.007
+TOTAL BRUTO PROCESSADO,518038,,1.3369999999999997
+processado/saneamento_long.parquet,194950,12.0,0.39
+processado/municipios.parquet,5570,26.0,0.95
+processado/ufs.parquet,27,17.0,0.01

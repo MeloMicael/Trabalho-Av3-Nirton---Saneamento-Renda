@@ -1,0 +1,22 @@
+problema,onde,ocorrencias,tratamento
+Linhas duplicadas,9848 esgoto x lixo,0,Nenhuma encontrada
+Simbolo '-' no campo numerico 'Valor' (texto),9848 esgoto x lixo,147711,"Convertido para 0 (zero absoluto, legenda IBGE)"
+Valores ausentes apos conversao,9848 esgoto x lixo,0,Nenhum
+Colunas constantes/redundantes (sem variacao),9848 esgoto x lixo,16,Removidas: Nível Territorial (Código); Nível Territorial; Unidade de Medida (Código); Unidade de Medida; Variável (Código); Variável; Ano (Código); Ano; Tipo de domicílio (Código); Tipo de domicílio; Principal forma de abastecimento de água (Código); Principal forma de abastecimento de água; Existência de canalização de água (Código); Existência de canalização de água; Localização do domicílio (Código); Localização do domicílio
+Nome do municipio concatenado com a sigla da UF ('Cidade - UF'),9848 esgoto x lixo,5570,Separado em 'municipio' e 'uf'; regiao derivada do 1o digito do codigo IBGE
+Linhas duplicadas,9848 agua,0,Nenhuma encontrada
+Simbolo '-' no campo numerico 'Valor' (texto),9848 agua,7059,"Convertido para 0 (zero absoluto, legenda IBGE)"
+Valores ausentes apos conversao,9848 agua,0,Nenhum
+Colunas constantes/redundantes (sem variacao),9848 agua,18,Removidas: Nível Territorial (Código); Nível Territorial; Unidade de Medida (Código); Unidade de Medida; Variável (Código); Variável; Ano (Código); Ano; Tipo de esgotamento sanitário (Código); Tipo de esgotamento sanitário; Destino do lixo (Código); Destino do lixo; Tipo de domicílio (Código); Tipo de domicílio; Existência de canalização de água (Código); Existência de canalização de água; Localização do domicílio (Código); Localização do domicílio
+Nome do municipio concatenado com a sigla da UF ('Cidade - UF'),9848 agua,5570,Separado em 'municipio' e 'uf'; regiao derivada do 1o digito do codigo IBGE
+Linhas duplicadas,10295 renda,0,Nenhuma encontrada
+Valores ausentes apos conversao,10295 renda,0,Nenhum
+Colunas constantes/redundantes (sem variacao),10295 renda,10,Removidas: Nível Territorial (Código); Nível Territorial; Ano (Código); Ano; Sexo (Código); Sexo; Cor ou raça (Código); Cor ou raça; Grupo de idade (Código); Grupo de idade
+Nome do municipio concatenado com a sigla da UF ('Cidade - UF'),10295 renda,5570,Separado em 'municipio' e 'uf'; regiao derivada do 1o digito do codigo IBGE
+Categorias hierarquicas (totais e subtotais) misturadas com categorias finais,9848 esgoto x lixo,250650,Mantidas so para validacao; removidas da tabela analitica para evitar dupla contagem
+Contagens absolutas nao comparaveis entre municipios de tamanhos diferentes,indicadores,5570,Normalizacao por total de domicilios do municipio (percentuais 0-100)
+"Mediana da renda amontoada em fracoes do salario minimo 2022 e valores redondos (R$ 1.212, 606, 808, 404, 1.200)",10295 renda,990,Mediana usada so como checagem de robustez; renda MEDIA e a variavel principal
+"Outliers de renda media (acima de Q3 + 1,5*IQR)",municipios,50,"Mantidos (sao municipios reais, ex.: Nova Lima, Sao Caetano); limite R$ 2,642.31. Uso de metodos robustos (Spearman, Kruskal-Wallis) e log da renda"
+Linhas de rodape (notas de fonte em HTML) dentro do CSV,renda.csv (UF),1,Removidas (mantidas so linhas com codigo de UF)
+Coluna vazia gerada por virgula no fim de cada linha,renda.csv (UF),1,Removida
+"Anos de referencia diferentes entre colunas (2010, 2021, 2022, 2025, 2026)",renda.csv (UF),1,Documentado como limitacao; renda municipal vem do Censo 2022 (mesmo ano do saneamento)

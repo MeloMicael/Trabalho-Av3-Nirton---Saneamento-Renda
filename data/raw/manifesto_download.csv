@@ -1,0 +1,4 @@
+arquivo,linhas,colunas,tamanho_bytes,data_acesso
+sidra_9848_esgoto_lixo_municipio.parquet,445600,23,824093,2026-11-30
+sidra_9848_agua_municipio.parquet,55700,23,271110,2026-11-30
+sidra_10295_renda_municipio.parquet,16710,17,244982,2026-11-30

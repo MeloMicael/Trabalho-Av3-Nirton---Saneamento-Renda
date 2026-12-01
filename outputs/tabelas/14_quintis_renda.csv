@@ -1,0 +1,6 @@
+quintil,municipios,renda_min,renda_max,domicilios,% esgoto adequado,% lixo coletado,% água da rede geral,% esgoto adequado + lixo coletado,dom_sem_esgoto_adequado,participacao_no_deficit_esgoto_%,participacao_nos_domicilios_%
+Q1 (mais pobres),1114,288.65,735.09,5862295,31.22,62.47,59.11,26.08,4032348,24.64,8.09
+Q2,1114,735.11,982.06,7832750,50.29,79.32,69.98,46.36,3893439,23.79,10.81
+Q3,1114,982.1,1327.63,11522308,71.34,91.3,76.58,69.21,3302168,20.18,15.9
+Q4,1114,1328.2,1603.19,10966763,80.87,94.58,84.34,79.33,2097597,12.82,15.14
+Q5 (mais ricos),1114,1603.31,4299.91,36272252,91.61,98.37,93.06,90.99,3041743,18.58,50.06

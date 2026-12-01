@@ -1,0 +1,12 @@
+checagem,resultado,detalhe
+Soma das categorias (esgoto x lixo) = total do municipio,OK,(max dif = 0)
+Subcategorias de esgoto somam o subtotal 'rede geral',OK,
+Subcategorias de lixo somam o subtotal 'coletado',OK,
+Total de domicilios igual nas extracoes de esgoto/lixo e de agua,OK,
+5.570 municipios em todas as extracoes,OK,
+Nenhum municipio com total de domicilios zero,OK,"(min = 322; max = 4,307,665)"
+Total Brasil de domicilios particulares permanentes ocupados,OK,"= 72,456,368 (Censo 2022 publica 72,4 milhoes)"
+Todos os municipios com renda apos o join,OK,(ausentes = 0)
+Faixa plausivel de renda media per capita (R$ 100 a R$ 10.000),OK,(min = 288.65; max = 4299.91)
+Todos os percentuais entre 0 e 100,OK,
+27 UFs casadas entre base municipal agregada e renda.csv,OK,

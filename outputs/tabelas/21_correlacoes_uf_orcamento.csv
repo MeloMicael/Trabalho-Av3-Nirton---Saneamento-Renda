@@ -1,0 +1,17 @@
+variavel_uf,indicador,spearman_rho,p_valor,n
+receita estadual per capita 2025,% esgoto adequado,-0.0464,0.8182,27
+receita estadual per capita 2025,% lixo coletado,0.0611,0.7623,27
+receita estadual per capita 2025,% água da rede geral,-0.0452,0.8229,27
+receita estadual per capita 2025,% esgoto adequado + lixo coletado,-0.0556,0.7831,27
+despesa estadual per capita 2025,% esgoto adequado,-0.0598,0.7669,27
+despesa estadual per capita 2025,% lixo coletado,0.0421,0.8347,27
+despesa estadual per capita 2025,% água da rede geral,-0.0269,0.8942,27
+despesa estadual per capita 2025,% esgoto adequado + lixo coletado,-0.069,0.7324,27
+renda per capita 2025 (PNAD),% esgoto adequado,0.7813,0.0,27
+renda per capita 2025 (PNAD),% lixo coletado,0.8304,0.0,27
+renda per capita 2025 (PNAD),% água da rede geral,0.7614,0.0,27
+renda per capita 2025 (PNAD),% esgoto adequado + lixo coletado,0.7855,0.0,27
+IDH 2021,% esgoto adequado,0.8505,0.0,27
+IDH 2021,% lixo coletado,0.8154,0.0,27
+IDH 2021,% água da rede geral,0.7891,0.0,27
+IDH 2021,% esgoto adequado + lixo coletado,0.8441,0.0,27
