@@ -28,7 +28,7 @@ from reportlab.platypus import (Image, KeepTogether, PageBreak, Paragraph, Simpl
 # ---------------------------------------------------------------------------
 # PREENCHER ANTES DA ENTREGA
 # ---------------------------------------------------------------------------
-LINK_GITHUB = "https://github.com/INSERIR-USUARIO/INSERIR-REPOSITORIO"
+LINK_GITHUB = "https://github.com/MeloMicael/Trabalho-Av3-Nirton---Saneamento-Renda"
 LINK_VIDEO = "https://INSERIR-LINK-DO-VIDEO"
 INTEGRANTES = [
     "Cauã da Silva Pitangueiras Soares",
