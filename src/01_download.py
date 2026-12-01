@@ -103,7 +103,7 @@ EXTRACOES = {
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true", help="baixar novamente")
-    args = ap.parse_args()
+    args, _ = ap.parse_known_args()  # ignora argumentos extras (ex.: kernel do Jupyter)
 
     manifesto = []
     for nome, func in EXTRACOES.items():

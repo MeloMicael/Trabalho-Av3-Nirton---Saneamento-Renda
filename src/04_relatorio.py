@@ -575,11 +575,14 @@ story += bullets([
 
 story += [P("8. Reprodutibilidade", "h1"), P(
     f"Todo o processo é reproduzível a partir do repositório (<link href='{LINK_GITHUB}' color='blue'>"
-    f"<u>{LINK_GITHUB}</u></link>). Ferramentas: Python 3.14, pandas, pyarrow, numpy, scipy, statsmodels, "
-    f"matplotlib e reportlab (versões em <font name='DV-I'>requirements.txt</font>). Ordem de execução: "
-    f"<font name='DV-I'>01_download.py</font> → <font name='DV-I'>02_preparacao.py</font> → "
-    f"<font name='DV-I'>03_analises.py</font> → <font name='DV-I'>04_relatorio.py</font>. Todos os números "
-    f"deste relatório são lidos automaticamente das tabelas geradas pelo código.", "pL")]
+    f"<u>{LINK_GITHUB}</u></link>). A forma mais simples é abrir o notebook "
+    f"<font name='DV-I'>AV3_Saneamento_Renda.ipynb</font> no Google Colab (botão “Abrir no Colab” do README) "
+    f"e executar todas as células. O mesmo código também está nos scripts da pasta "
+    f"<font name='DV-I'>src/</font>, executados na ordem <font name='DV-I'>01_download.py</font> → "
+    f"<font name='DV-I'>02_preparacao.py</font> → <font name='DV-I'>03_analises.py</font> → "
+    f"<font name='DV-I'>04_relatorio.py</font>. Ferramentas: Python 3, pandas, pyarrow, numpy, scipy, "
+    f"statsmodels, matplotlib e reportlab (versões em <font name='DV-I'>requirements.txt</font>). Todos os "
+    f"números deste relatório são lidos automaticamente das tabelas geradas pelo código.", "pL")]
 
 story += [P("Referências", "h1")]
 story += bullets([

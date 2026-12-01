@@ -230,8 +230,15 @@ o = mun.sort_values("renda_media")
 x_c = np.r_[0, o.domicilios.cumsum() / o.domicilios.sum()]
 y_c = np.r_[0, o.dom_sem_esgoto_adequado.cumsum() / o.dom_sem_esgoto_adequado.sum()]
 y_l = np.r_[0, o.dom_sem_coleta.cumsum() / o.dom_sem_coleta.sum()]
-ic_esg = 1 - 2 * np.trapezoid(y_c, x_c)
-ic_lix = 1 - 2 * np.trapezoid(y_l, x_c)
+
+
+def area(y, x):
+    """Area sob a curva pela regra do trapezio."""
+    return float(np.sum((x[1:] - x[:-1]) * (y[1:] + y[:-1]) / 2))
+
+
+ic_esg = 1 - 2 * area(y_c, x_c)
+ic_lix = 1 - 2 * area(y_l, x_c)
 fig, ax = plt.subplots(figsize=(6, 6))
 ax.plot(x_c, y_c, label=f"Sem esgoto adequado (IC = {br(ic_esg)})", color="#e76f51")
 ax.plot(x_c, y_l, label=f"Sem coleta de lixo (IC = {br(ic_lix)})", color="#2a9d8f")

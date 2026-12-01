@@ -2,6 +2,8 @@
 
 **Disciplina:** Análises de Negócios com Uso de Big Data — Trabalho Avaliativo AV3
 
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MeloMicael/Trabalho-Av3-Nirton---Saneamento-Renda/blob/main/AV3_Saneamento_Renda.ipynb)
+
 ## Objetivo
 
 Investigar, com dados de todos os **5.570 municípios brasileiros**, se a renda domiciliar per capita está associada ao acesso a saneamento básico (esgotamento sanitário adequado, coleta de lixo e água da rede geral) e se o déficit de saneamento está concentrado nos municípios mais pobres — hipótese que, se confirmada, justifica que o investimento público em saneamento seja **focalizado** (priorizando municípios de menor renda) em vez de homogêneo.
@@ -53,6 +55,7 @@ Todo o volume bruto é lido, validado e tratado (nenhuma amostragem). As anális
 ```
 projeto-av3/
 ├── README.md
+├── AV3_Saneamento_Renda.ipynb   # notebook completo (Google Colab), mesmo código dos scripts
 ├── requirements.txt
 ├── src/
 │   ├── 01_download.py      # obtenção dos dados (API SIDRA) -> data/raw/*.parquet
@@ -70,10 +73,20 @@ projeto-av3/
 
 ## Ambiente de execução
 
-- Python 3.14.5 (Windows 11)
+- Google Colab (Python 3 e bibliotecas pré-instaladas; a célula 0 do notebook imprime as versões usadas)
+- Localmente: Python 3.14.5 (Windows 11). O código também foi testado com Python 3.13, pandas 2.2 e numpy 2.1.
 - Bibliotecas e versões em [`requirements.txt`](requirements.txt): pandas, pyarrow, numpy, scipy, statsmodels, matplotlib, requests, reportlab, pillow
 
 ## Como executar
+
+### Opção 1 — Google Colab (recomendado)
+
+1. Clique no botão **Abrir no Colab** no topo deste README (ou abra `AV3_Saneamento_Renda.ipynb` pelo Colab).
+2. Menu **Ambiente de execução → Executar tudo**.
+
+A primeira célula clona este repositório (os dados brutos já estão em `data/raw/`) e instala o `reportlab`. As demais bibliotecas já vêm no Colab. O notebook executa, em ordem, o mesmo código dos scripts `src/01` a `src/04`, com os gráficos e as tabelas exibidos nas células.
+
+### Opção 2 — Localmente, com os scripts
 
 ```bash
 python -m venv .venv

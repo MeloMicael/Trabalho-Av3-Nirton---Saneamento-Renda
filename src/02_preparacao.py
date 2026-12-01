@@ -110,7 +110,8 @@ def limpar_sidra(df: pd.DataFrame, nome: str) -> pd.DataFrame:
         trat = ("Convertido para 0 (zero absoluto, legenda IBGE)" if simb == "-"
                 else "Convertido para ausente (NaN)")
         registrar(f"Simbolo '{simb}' no campo numerico 'Valor' (texto)", nome, int(cont), trat)
-    df = df.assign(valor=pd.to_numeric(v.replace(SIMBOLOS), errors="coerce"))
+    # astype(object): permite trocar texto por numero em qualquer versao do pandas
+    df = df.assign(valor=pd.to_numeric(v.astype(object).replace(SIMBOLOS), errors="coerce"))
     nan = int(df["valor"].isna().sum())
     registrar("Valores ausentes apos conversao", nome, nan,
               "Nenhum" if nan == 0 else "Mantidos como NaN e excluidos das medias")
@@ -327,14 +328,14 @@ for c in uf_df.columns[2:]:
 uf_df["receita_per_capita"] = uf_df.receitas_2025 / uf_df.pop_estimada
 uf_df["despesa_per_capita"] = uf_df.despesas_2025 / uf_df.pop_estimada
 
-agg = (mun.groupby(["cod_uf", "uf", "regiao"])
-       .apply(lambda g: pd.Series({
-           "domicilios": g.domicilios.sum(),
-           "pct_esgoto_adequado": (g.domicilios * g.pct_esgoto_adequado).sum() / g.domicilios.sum(),
-           "pct_lixo_coletado": (g.domicilios * g.pct_lixo_coletado).sum() / g.domicilios.sum(),
-           "pct_agua_rede": (g.domicilios * g.pct_agua_rede).sum() / g.domicilios.sum(),
-           "pct_san_completo": (g.domicilios * g.pct_san_completo).sum() / g.domicilios.sum(),
-       }), include_groups=False).reset_index())
+# Percentual da UF = media dos municipios ponderada pelo numero de domicilios
+IND_UF = ["pct_esgoto_adequado", "pct_lixo_coletado", "pct_agua_rede", "pct_san_completo"]
+pesos = mun[["cod_uf", "uf", "regiao", "domicilios"]].copy()
+for c in IND_UF:
+    pesos[c] = mun[c] * mun["domicilios"]
+agg = pesos.groupby(["cod_uf", "uf", "regiao"], as_index=False, observed=True).sum()
+for c in IND_UF:
+    agg[c] = agg[c] / agg["domicilios"]
 ufs = agg.merge(uf_df, on="cod_uf", how="left")
 checar("27 UFs casadas entre base municipal agregada e renda.csv",
        len(ufs) == 27 and ufs.receitas_2025.notna().all())

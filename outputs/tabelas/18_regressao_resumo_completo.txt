@@ -5,7 +5,7 @@ Dep. Variable:     pct_esgoto_adequado   R-squared:                       0.472
 Model:                             OLS   Adj. R-squared:                  0.472
 Method:                  Least Squares   F-statistic:                     1164.
 Date:                 Mon, 30 Nov 2026   Prob (F-statistic):               0.00
-Time:                         22:42:46   Log-Likelihood:                -25296.
+Time:                         23:15:57   Log-Likelihood:                -25296.
 No. Observations:                 5570   AIC:                         5.061e+04
 Df Residuals:                     5563   BIC:                         5.065e+04
 Df Model:                            6                                         
@@ -37,7 +37,7 @@ Dep. Variable:      pct_lixo_coletado   R-squared:                       0.459
 Model:                            OLS   Adj. R-squared:                  0.459
 Method:                 Least Squares   F-statistic:                     731.2
 Date:                Mon, 30 Nov 2026   Prob (F-statistic):               0.00
-Time:                        22:42:46   Log-Likelihood:                -22109.
+Time:                        23:15:57   Log-Likelihood:                -22109.
 No. Observations:                5570   AIC:                         4.423e+04
 Df Residuals:                    5563   BIC:                         4.428e+04
 Df Model:                           6                                         
@@ -69,7 +69,7 @@ Dep. Variable:          pct_agua_rede   R-squared:                       0.235
 Model:                            OLS   Adj. R-squared:                  0.235
 Method:                 Least Squares   F-statistic:                     299.7
 Date:                Mon, 30 Nov 2026   Prob (F-statistic):               0.00
-Time:                        22:42:46   Log-Likelihood:                -23728.
+Time:                        23:15:57   Log-Likelihood:                -23728.
 No. Observations:                5570   AIC:                         4.747e+04
 Df Residuals:                    5563   BIC:                         4.752e+04
 Df Model:                           6                                         
