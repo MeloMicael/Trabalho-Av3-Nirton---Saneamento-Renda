@@ -31,10 +31,11 @@ from reportlab.platypus import (Image, KeepTogether, PageBreak, Paragraph, Simpl
 LINK_GITHUB = "https://github.com/MeloMicael/Trabalho-Av3-Nirton---Saneamento-Renda"
 LINK_VIDEO = "https://INSERIR-LINK-DO-VIDEO"
 INTEGRANTES = [
+    "Alexandre Gabriel Francisco da Silva",
     "Cauã da Silva Pitangueiras Soares",
-    "Richard de Sousa Santos",
-    "Alexandre Gabriel [COMPLETAR NOME COMPLETO]",
-    "Gabriel Santos [COMPLETAR NOME COMPLETO]",
+    "Gabriel Santos",
+    "Micael De Jesus Melo",
+    "Richard de Souza Santos",
 ]
 INSTITUICAO = ""  # opcional, ex.: "Nome da Faculdade - Curso"
 PROFESSOR = ""    # opcional

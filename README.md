@@ -15,10 +15,11 @@ Perguntas de pesquisa:
 
 ## Integrantes
 
+- Alexandre Gabriel Francisco da Silva
 - Cauã da Silva Pitangueiras Soares
-- Richard de Sousa Santos
-- Alexandre Gabriel *(completar nome completo)*
-- Gabriel Santos *(completar nome completo)*
+- Gabriel Santos
+- Micael De Jesus Melo
+- Richard de Souza Santos
 
 ## Fonte dos dados
 
