@@ -29,7 +29,7 @@ from reportlab.platypus import (Image, KeepTogether, PageBreak, Paragraph, Simpl
 # PREENCHER ANTES DA ENTREGA
 # ---------------------------------------------------------------------------
 LINK_GITHUB = "https://github.com/MeloMicael/Trabalho-Av3-Nirton---Saneamento-Renda"
-LINK_VIDEO = "https://INSERIR-LINK-DO-VIDEO"
+LINK_VIDEO = "https://youtu.be/bT-KL_KfhnU"
 INTEGRANTES = [
     "Alexandre Gabriel Francisco da Silva",
     "Cauã da Silva Pitangueiras Soares",

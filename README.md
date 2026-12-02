@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MeloMicael/Trabalho-Av3-Nirton---Saneamento-Renda/blob/main/AV3_Saneamento_Renda.ipynb)
 
+**Vídeo de apresentação:** https://youtu.be/bT-KL_KfhnU · **Relatório:** [`relatorio/Relatorio_AV3_Saneamento_Renda.pdf`](relatorio/Relatorio_AV3_Saneamento_Renda.pdf)
+
 ## Objetivo
 
 Investigar, com dados de todos os **5.570 municípios brasileiros**, se a renda domiciliar per capita está associada ao acesso a saneamento básico (esgotamento sanitário adequado, coleta de lixo e água da rede geral) e se o déficit de saneamento está concentrado nos municípios mais pobres — hipótese que, se confirmada, justifica que o investimento público em saneamento seja **focalizado** (priorizando municípios de menor renda) em vez de homogêneo.
